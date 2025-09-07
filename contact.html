@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<head>
+    <title>
+        Curriculum Vitae
+    </title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Added styles for form elements to match the site's aesthetic */
+        .form-container {
+            text-align: left; /* Align form elements to the left inside the card */
+        }
+
+        label {
+            font-family: 'Times New Roman', Times, serif;
+            font-weight: bold;
+            margin-top: 15px;
+            display: block; /* Ensures labels appear on their own line */
+        }
+
+        input[type=text], select, textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box; /* Makes sure padding doesn't affect final width */
+            margin-top: 6px;
+            margin-bottom: 16px;
+            resize: vertical; /* Allow vertical resizing of textarea */
+        }
+
+        input[type=submit] {
+            /* Copied styles from #button-sayhello to make the button consistent */
+            background: linear-gradient(135deg, #000000, #434343);
+            color: white;
+            padding: 12px 22px;
+            border-radius: 25px;
+            font-size: 16px;
+            font-weight: 600;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+            transition: all 0.3s ease;
+            margin-top: 10px;
+        }
+
+        input[type=submit]:hover {
+            background: linear-gradient(135deg, #434343, #000000);
+            transform: translateY(-3px);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.35);
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar-flex">
+            <div class="navbar-start">
+                <a class="title-text" href="index.html">Curriculum Vitae</a>
+            </div>
+            <div class="navbar-end">
+                <div class="navbar-item">
+                    <button id="button-sayhello" onclick="location.href='contact.html'">Say Hello</button>
+                </div>
+                <div class="navbar-item">
+                    <button id="button-sayhello" onclick="location.href='CV-JULI 2025.pdf'" download="CV-JULI 2025.pdf">Download</button>
+                </div>
+            </div>
+    </nav>
+    
+    <h1 class="title-card">
+        CONTACT
+    </h1>
+
+    <section class="lembar">
+        <div class="form-container">
+            <form action="#"> <label for="fname">First Name</label>
+                <input type="text" id="fname" name="firstname" placeholder="Your name..">
+
+                <label for="lname">Last Name</label>
+                <input type="text" id="lname" name="lastname" placeholder="Your last name..">
+
+                <label for="country">Country</label>
+                <select id="country" name="country">
+                    <option value="australia">Australia</option>
+                    <option value="canada">Canada</option>
+                    <option value="usa">USA</option>
+                </select>
+
+                <label for="subject">Subject</label>
+                <textarea id="subject" name="subject" placeholder="Write something.." style="height:200px"></textarea>
+
+                <input type="submit" value="Submit">
+            </form>
+        </div>
+    </section>
+</body>
+</html>

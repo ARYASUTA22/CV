@@ -1,0 +1,130 @@
+nav {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    padding-left: 10%;
+    padding-right: 10%;
+    height: 100px;
+    margin-bottom: 100px;
+}
+
+.navbar-end{
+    flex-grow: 7;
+    display: flex;
+    gap:12px;
+    margin: 20px;
+    flex-direction: row;
+}
+
+.link-text {
+    font-size: 36px;
+    font-family: 'Times New Roman', Times, serif;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.title-text {
+    font-size: 36px;
+    font-family: 'Times New Roman', Times, serif;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.title-card {
+    text-align: center;
+    font-size: 36px;
+    font-family: 'Times New Roman', Times, serif;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#button-sayhello{
+  background: linear-gradient(135deg, #000000, #434343); /* sleek gradient */
+  color: white;
+  padding: 10px 20px;
+  border-radius: 25px; /* rounded pill shape */
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+  transition: all 0.3s ease;
+}
+
+#button-sayhello:hover{
+  background: linear-gradient(135deg, #434343, #000000);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.35);
+}
+
+.introduction{
+    width: 80%;
+    max-width: 900px;
+    padding: 30px;
+    background: white;
+    box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2), 0 6px 20px 0 rgba(0,0,0,0.19);
+    text-align: center;
+    border-radius: 8px;
+    margin: 20px auto;
+}
+
+.lembar{
+    width: 80%;
+    max-width: 1400px;
+    padding: 30px;
+    background: white;
+    box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2), 0 6px 20px 0 rgba(0,0,0,0.19);
+    text-align: center;
+    border-radius: 8px;
+    margin: 20px auto;
+}
+
+
+.options{
+    height: 600px;
+    display: flex;
+    justify-content: center;
+    align-content: space-evenly;
+    align-items: center;
+}
+
+.options-item{
+    margin: 50px;
+    height: 300px;
+    width: 300px;
+    text-align: center;
+    align-content: center;
+    color: white;
+    background: linear-gradient(135deg, #000000, #434343); 
+    margin: 25x;
+    font-size: 36px; 
+    box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2), 0 6px 20px 0 rgba(0,0,0,0.19);
+    border-radius: 8px;
+    transition-duration: all 0.5 ease;
+}
+
+.options-item:hover{
+    background: linear-gradient(135deg, #434343, #000000);
+}
+
+@media (max-width:1256px) {
+    .options{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .options-item{
+        width: 90%;
+        height: 90%;
+    }
+}
+
+@media (max-width:768px) {
+    .navbar-end{
+        flex-direction: column;
+        align-items: stretch;
+    }
+}
